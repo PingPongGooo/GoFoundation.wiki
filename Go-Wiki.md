@@ -1,6 +1,5 @@
 Welcome to the GoFoundation wiki!
-
-Go 语言基础。 
+ 
 Go语言雏形设想，始于2007年，当时的 Go 的 三位创始人。为了解决Google在软件开发中遇到的一些困难。
 主要是这些困难：
 1. 多核软件架构
